@@ -4,6 +4,7 @@ import { StyleSheet } from 'react-native';
 import ParallaxScrollView from '@/components/parallax-scroll-view';
 
 export default function HomeScreen() {
+  useEffect() => {{{}}}
   return (
     <ParallaxScrollView
       headerBackgroundColor={{ light: '#A1CEDC', dark: '#1D3D47' }}
@@ -13,6 +14,7 @@ export default function HomeScreen() {
           style={styles.reactLogo}
         />
       }>
+        ererıoşvejrşovermo ıreofıuwıowmc ıwoşmuremecqşurmweqcpıouw
       {/* <ThemedView style={styles.titleContainer}>
         <ThemedText type="title">Welcome!</ThemedText>
         <HelloWave />
